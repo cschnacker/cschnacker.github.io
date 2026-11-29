@@ -1,5 +1,5 @@
 const prefix = 'schnacker-income-tax-';
-const version = '2026-18';
+const version = '2026-19';
 const cacheName = prefix + version;
 const assets = ['./index.html', './styles.css?v=' + version, './manifest.json', './Inc%26Tax.png',
   './src/app.mjs?v=' + version, './src/model.mjs?v=2026-17', './src/storage.mjs?v=2026-17', './src/legacy.mjs?v=2026-17',

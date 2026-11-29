@@ -154,8 +154,8 @@ function buildForms() {
     ]),
     fieldset('income', 'Other income before primary retirement', [['other', 'Other taxable income ($)'], ['otherGrowth', 'Other income growth (%/yr)']]),
     fieldset('income', 'Pre-tax costs per year', [
-      ['pretax', 'Other pre-tax deductions ($/yr)'], ['pretaxGrowth', 'Deduction growth (%/yr)'],
-      ['health', 'Pre-tax health premiums ($/yr)'], ['healthGrowth', 'Premium growth (%/yr)']]),
+      ['health', 'Pre-tax health premiums ($/yr)'], ['healthGrowth', 'Premium growth (%/yr)'],
+      ['pretax', 'Other pre-tax deductions ($/yr)'], ['pretaxGrowth', 'Deduction growth (%/yr)']]),
     fieldset('income', 'Other credits', [
       ['credits', 'Other federal credits ($)'], ['creditGrowth', 'Federal credit growth (%/yr)'],
       ['earnedIncomeCredit', 'Estimated earned income credit ($)'], ['collegeCredit', 'Estimated college credit ($)'],
