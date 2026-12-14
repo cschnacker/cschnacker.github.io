@@ -1,8 +1,9 @@
 const prefix = 'schnacker-income-tax-';
-const version = '2026-19';
+const version = '2026-20';
 const cacheName = prefix + version;
-const assets = ['./index.html', './styles.css?v=' + version, './manifest.json', './Inc%26Tax.png',
-  './src/app.mjs?v=' + version, './src/model.mjs?v=2026-17', './src/storage.mjs?v=2026-17', './src/legacy.mjs?v=2026-17',
+const assets = ['./index.html', './styles.css?v=2026-19', './manifest.json?v=' + version, './Inc%26Tax.png',
+  './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
+  './src/app.mjs?v=2026-19', './src/model.mjs?v=2026-17', './src/storage.mjs?v=2026-17', './src/legacy.mjs?v=2026-17',
   './src/tax-data.mjs', './src/calculations.mjs?v=2026-17', './data/releases.json'];
 
 self.addEventListener('install', event => {

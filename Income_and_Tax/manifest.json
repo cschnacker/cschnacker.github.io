@@ -5,7 +5,12 @@
   "scope": "./",
   "start_url": "./index.html",
   "display": "standalone",
+  "description": "Project household income, taxes, spending, and investment balances year by year.",
   "theme_color": "#142a3c",
   "background_color": "#f2f5f7",
-  "icons": [{ "src": "Inc%26Tax.png", "sizes": "550x550", "type": "image/png", "purpose": "any" }]
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
 }
